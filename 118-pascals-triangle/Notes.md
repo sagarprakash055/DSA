@@ -1,1 +1,1 @@
-<h2>pascals-triangle Notes</h2><hr>[ Time taken: 16m 45s ]
+<h2>pascals-triangle Notes</h2><hr>[ Time taken: 20m 42s ]
