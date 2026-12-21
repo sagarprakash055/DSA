@@ -6,23 +6,24 @@ private:
     void merge(vector<int>& nums, int low, int mid, int high) {
 
         // Step 1: Count reverse pairs
-        int right = mid + 1;
+        int i = low;
 
-        for(int left = low; left <= mid; left++) {
+        for(int right = mid+1; right <= high; right++) {
 
-            while(right <= high &&
-                  (long long)nums[left] > 2LL * nums[right]) {
-                right++;
+            while(i <= mid &&
+                  (long long)nums[i] <= 2LL * nums[right]) {
+                    i++;
             }
 
-            cnt += (right - (mid + 1));
+            cnt += (mid-i+1);
         }
 
         // Step 2: Normal merge operation
         vector<int> temp;
 
         int left = low;
-        right = mid + 1;
+
+        int right = mid + 1;
 
         while(left <= mid && right <= high) {
 
