@@ -15,7 +15,7 @@ public:
                 if(nums[mid] == nums[mid-1]){
                     l = mid+1;
                 }else{
-                    r = mid-2;
+                    r = mid-1;
                 }
             }
         }
